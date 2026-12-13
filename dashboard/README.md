@@ -17,11 +17,13 @@ Dashboard ini mengintegrasikan tiga pendekatan utama Enterprise Analytics, yaitu
 
 ## Dashboard Access
 
-Dashboard dapat diakses melalui tautan berikut:
+Dashboard interaktif dapat diakses secara publik melalui tautan berikut:
 
-**[Access Interactive Power BI Dashboard](MASUKKAN_PUBLIC_LINK_POWER_BI)**
+**[Access Interactive Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiY2M1OWUzZTAtYWUwZi00MmI0LThlZmUtYmFmY2I4M2YxNDI5IiwidCI6IjM0ODViOTYzLTgyYmEtNGE2Zi04MTBmLWI1Y2MyMjZmZjg5OCIsImMiOjEwfQ%3D%3D)**
 
-File Microsoft Power BI:
+Pengguna dapat mengakses dashboard untuk melakukan eksplorasi data melalui fitur navigasi, slicer, filter, dan visualisasi interaktif.
+
+File Microsoft Power BI juga tersedia untuk diunduh:
 
 **[Download Power BI File (.pbix)](2802401953_dashboard.pbix)**
 
